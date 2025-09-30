@@ -1,11 +1,10 @@
 export const Footer = () => (
 	<footer className="footer mt-auto py-3 text-center">
-		<p>
-			Check the <a target="_blank" href="https://4geeks.com/docs/start/start-react-advanced-project">template documentation</a> <i className="fa-solid fa-file"></i> for help.
-		</p>
-		<p>
-			Made with <i className="fa fa-heart text-danger" /> by{" "}
-			<a href="http://www.4geeksacademy.com">4Geeks Academy</a>
-		</p>
+		<div className="row bg-dark">
+			<div className="madeby col-12">
+				<p className="mt-3">Copyright &copy; </p>
+				<p className="">Powered by <a href="https://www.swapi.tech/">Star Wars API</a></p>
+			</div>
+		</div>
 	</footer>
 );
